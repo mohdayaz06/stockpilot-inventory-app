@@ -21,7 +21,7 @@ spec:
     spec:
       containers:
       - name: backend
-        image: mohdayazz/stockpilot-backend:build-13
+        image: mohdayazz/stockpilot-backend:v1
         imagePullPolicy: Always
 
         ports:
